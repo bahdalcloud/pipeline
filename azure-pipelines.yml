@@ -14,7 +14,7 @@ steps:
   inputs:
     provider: 'azurerm'
     command: 'init'
-    backendServiceArm: 'federation'
+    backendServiceArm: 'few'
     backendAzureRmStorageAccountName: 'ausvic'
     backendAzureRmContainerName: 'tfstate'
     backendAzureRmKey: 'abcstate'
